@@ -11,11 +11,11 @@ jobs:
     runs-on: windows-2022
 
     steps:
-      - name: Checkout VesperTV 1.0.74
+      - name: Checkout VesperTV 1.0.70
         uses: actions/checkout@v4
         with:
           repository: NoXqc/VesperTV
-          ref: 1.0.74-dev.1036
+          ref: 026e52189565982fb4682235f040066c354c29d3
           submodules: recursive
 
       - name: Install Flutter
@@ -41,7 +41,7 @@ jobs:
       - name: Upload Windows build
         uses: actions/upload-artifact@v4
         with:
-          name: VesperTV-1.0.74-1036-windows-x64
+          name: VesperTV-1.0.70-861-windows-x64
           path: build/windows/x64/runner/Release/
           if-no-files-found: error
           retention-days: 7
